@@ -1,3 +1,10 @@
+<div align="center">
+
+![](https://github.com/mehhovcki-dev/group-autoclaimer/blob/main/images/title.png?raw=true)
+
+</div>
+
+
 # welcome to mehhovcki group autoclaimer wiki!
 mehhovcki group autoclaimer v6 is a brand new generation of mehhovcki autoclaimers, allowing literally anyone to experience themselves in claiming groups via magic of code.
 
