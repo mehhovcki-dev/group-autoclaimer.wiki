@@ -1,0 +1,7 @@
+# welcome to mehhovcki group autoclaimer wiki!
+## what is mehhovcki group autoclaimer?
+group autoclaimer - is a software, which allows users to claim ownership of ownerless group via power of coding.
+## can this software find groups?
+no. you have to connect autoclaimer to a group finder yourself. 
+## can i get v-bucks for this? 🥺
+no.
